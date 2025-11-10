@@ -1,0 +1,28 @@
+.game {
+  width: 100dvw;
+  height: 100dvh;
+  position: relative;
+}
+
+.header {
+  width: 100%;
+  height: 10%;
+}
+
+.player-panel {
+  width: 100%;
+  height: 30%;
+  background-color: #333;
+}
+
+.environment {
+  width: 100%;
+  height: 50%;
+  background-color: #444;
+}
+
+.log {
+  width: 100%;
+  height: 10%;
+  background-color: #555;
+}
